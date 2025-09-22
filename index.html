@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Heladería Nina Paleta</title>
+  <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+  <div class="header">
+    <div class="header-left">
+      <i class="fas fa-map-marker-alt"></i>
+      <span>Machachi - Quito - Ecuador</span>
+    </div>
+  </div>
+
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <img src="imagenes/LOGO_NINA_PALETA.png" alt="Logo de Heladería Nina Paleta">
+      </a>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="home-icon">Inicio</a></li>
+        <li><a href="menu.html">Menú</a></li>
+        <li><a href="ubicacion.html">Ubicación</a></li>
+        <li><a href="quienes_somos.html">Quiénes Somos</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="social-icons">
+    <a href="https://www.facebook.com/ninapaleta" class="social-icon">
+      <img src="https://static.vecteezy.com/system/resources/previews/022/227/316/large_2x/facebook-logo-icon-free-png.png" alt="Facebook">
+    </a>
+    <a href="https://www.tiktok.com/@nina.paleta.ec?_t=8Vi63FpprFO&_r=1" class="social-icon">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Ionicons_logo-tiktok.svg/512px-Ionicons_logo-tiktok.svg.png" alt="TikTok">
+    </a>
+  </div>
+
+  <a href="https://api.whatsapp.com/send/?phone=593999123456&text&type=phone_number&app_absent=0" class="whatsapp-float">
+    <img src="imagenes/whatsapp_icono.jpg" alt="WhatsApp">
+  </a>
+
+  <section class="hero">
+    <div class="hero-video">
+      <video id="videoPaletas" autoplay muted loop playsinline>
+        <source src="videos/ninap.mp4" type="video/mp4">
+        Tu navegador no soporta el video.
+      </video>
+    </div>
+
+    
+  </section>
+
+  <div class="video-controls">
+    <button onclick="activarSonido()">🔊 Activar sonido</button>
+    <button onclick="silenciarVideo()">🔇 Silenciar</button>
+  </div>
+
+  <section class="categories">
+    <div class="category-grid">
+      <div class="category-item" style="background-image: url('imagenes/H.jpg');">
+        <span>PALETAS ARTESANALES</span>
+        <button onclick="location.href='sabores.html'">Ver Fotos</button>
+      </div>
+
+      <div class="category-item" style="background-image: url('imagenes/105.jpg');">
+        <span>CERVEZAS ARTESANALES Y CÓCTELES</span>
+        <button onclick="location.href='licores.html'">Ver Fotos</button>
+      </div>
+
+      <div class="category-item" style="background-image: url('imagenes/K.jpg');">
+        <span>CARTA COMPLETA</span>
+        <button onclick="location.href='menu.html'">Ver Fotos</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección alternativa -->
+  <section class="hero-alt">
+    <div class="hero-alt-bg" id="hero-bg"></div>
+    <div class="hero-alt-content">
+      <h1 id="hero-text">¡CONOCE!</h1>
+      <a href="https://www.facebook.com/ninapaleta" target="_blank" class="cta-button">¡DATE UNA VUELTA!</a>
+    </div>
+  </section>
+
+ 
+  <footer class="footer">
+    <div class="footer-column">
+      <img src="imagenes/LOGO_NINA_PALETA.png" alt="Logo de Heladería Nina Paleta" class="footer-logo" />
+    </div>
+
+    <div class="footer-column center">
+      <p class="footer-title">Contáctanos</p>
+      <p>0988 27 27 37</p>
+      <p>Domingo a Miércoles · 9:00 am – 10:00 pm</p>
+      <p>Jueves a Sábado · 9:00 am – 12:00 am</p>
+    </div>
+
+    <div class="footer-column">
+      <p class="footer-title">Correo Electrónico</p>
+      <form class="subscribe-form">
+        <button type="submit">heladerianinapaleta.com</button>
+      </form>
+    </div>
+  </footer>
+
+  <script src="js/index.js"></script>
+</body>
+</html>

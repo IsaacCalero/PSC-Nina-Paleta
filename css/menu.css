@@ -1,0 +1,262 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+    background-color: #000;
+    font-family: 'Segoe UI', sans-serif;
+    color: white;
+}
+
+header {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 10;
+}
+
+select {
+    padding: 10px 14px;
+    font-size: 14px;
+    border: none;
+    border-radius: 6px;
+    background-color: #ffffffcc;
+    color: #333;
+    cursor: pointer;
+}
+
+main {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    position: relative;
+    overflow: hidden; /* Evita scroll general */
+}
+
+
+#productosContainer {
+    position: fixed;
+    top: 100px;
+    left: 20px;
+    width: 300px;
+    height: calc(100vh - 140px);
+    overflow-y: auto;
+    background: rgba(0,0,0,0.6);
+    padding: 1rem;
+    border-radius: 10px;
+    padding-bottom: 180px; 
+    z-index: 5;
+}
+
+.producto {
+    margin-bottom: 1rem;
+    padding: 0.5rem;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+.producto h3 {
+    font-size: 14px;
+    color: #ffb347;
+    margin-bottom: 0.3rem;
+}
+
+.producto p {
+    font-size: 12px;
+    margin-bottom: 0.3rem;
+}
+
+.producto input[type="number"] {
+    width: 50px;
+    padding: 3px;
+    margin-right: 5px;
+    border-radius: 4px;
+    border: none;
+}
+
+.producto button {
+    padding: 4px 8px;
+    font-size: 12px;
+    background: #ff7f50;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    color: white;
+    transition: 0.2s;
+}
+
+.producto button:hover {
+    background: #ff5722;
+}
+
+
+ul, ol, .sabores-list {
+    margin: 5px 0 10px 20px;
+    padding-left: 20px;
+    font-size: 0.9em;
+    color: #ccc;
+}
+
+ul li, ol li, .sabores-list li {
+    margin-bottom: 4px;
+    line-height: 1.3;
+}
+
+ul li::marker, ol li::marker, .sabores-list li::marker {
+    color: #ffb347;
+}
+
+
+
+.carousel-container {
+  display: flex;
+  justify-content: center;  
+  align-items: center;       
+  position: absolute;
+  top: 0;
+  left: 320px;
+  width: calc(100% - 340px);
+  height: 100vh;
+}
+
+
+.carousel-container img {
+    width: 100%;
+    height: 115%;
+    object-fit: contain;
+    transition: opacity 0.3s ease;
+}
+
+.arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255, 255, 255, 0.1);
+    border: none;
+    font-size: 2rem;
+    color: white;
+    padding: 10px 16px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background 0.3s;
+    z-index: 5;
+}
+
+.arrow:hover {
+    background: rgba(255, 255, 255, 0.3);
+}
+
+.arrow.left {
+    left: 0;
+}
+
+.arrow.right {
+    right: 0;
+}
+
+.indicator {
+    position: absolute;
+    bottom: 20px;
+    right: 30px;
+    background: rgba(0, 0, 0, 0.5);
+    padding: 5px 10px;
+    border-radius: 8px;
+    font-size: 13px;
+    color: white;
+}
+
+
+#productosContainer::-webkit-scrollbar {
+    width: 8px;
+}
+
+#productosContainer::-webkit-scrollbar-track {
+    background: rgba(255,255,255,0.1);
+    border-radius: 4px;
+}
+
+#productosContainer::-webkit-scrollbar-thumb {
+    background: rgba(255,255,255,0.3);
+    border-radius: 4px;
+}
+
+#productosContainer::-webkit-scrollbar-thumb:hover {
+    background: rgba(255,255,255,0.5);
+}
+
+
+#enviarWhatsApp {
+    position: fixed; 
+    bottom: 20px;    
+    right: 20px;     
+    z-index: 20;     
+    padding: 10px 15px;
+    background-color: #25D366; 
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+#enviarWhatsApp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 20;
+    padding: 10px 15px;
+    background-color: #25D366;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+#carritoContainer {
+  position: fixed;
+  top: 100px;
+  right: 20px;
+  width: 280px;
+  max-height: calc(100vh - 160px);
+  overflow-y: auto;
+  background: rgba(0, 0, 0, 0.6);
+  padding: 1rem;
+  border-radius: 10px;
+  z-index: 10;
+  color: white;
+}
+
+#btnVolverInicio {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  z-index: 9999;
+  padding: 10px 14px;
+  background-color: #4bbdff;
+  color: rgb(255, 255, 255);
+  border-radius: 50px;
+  text-decoration: none;
+  font-size: 14px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+  transition: background 0.3s ease;
+}
+
+#btnVolverInicio:hover {
+  background-color: #ffa500;
+}
+
+
+#imageViewer {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+

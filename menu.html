@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menú - Nina Paleta</title>
+  <link rel="stylesheet" href="css/menu.css">
+</head>
+<body>
+
+  <header>
+    <select id="imageSelector">
+      <option value="1">Sanduches y Barbacoa </option>
+      <option value="2">Paletas y Mascopaletas</option>
+      <option value="3">Cervezas Artesanales y Cócteles</option>
+      <option value="4">Picadas y Bebidas</option>
+    </select>
+  </header>
+
+  <main class="menu-grid">
+    <div class="opciones" id="opcionesMenu">
+    </div>
+
+    <div class="carousel-container">
+      <button class="arrow left" id="prevBtn">&#8592;</button>
+      <img id="imageViewer" src="" alt="Menú Nina Paleta" />
+      <button class="arrow right" id="nextBtn">&#8594;</button>
+      <div class="indicator" id="imageIndicator"></div>
+    </div>
+  </main>
+
+  <section id="pedido"></section>
+
+  <button id="enviarWhatsApp">Enviar pedido por WhatsApp</button>
+
+  <a href="index.html" id="btnVolverInicio">Volver al inicio</a>
+
+  <script src="js/menu.js"></script>
+</body>
+</html>
